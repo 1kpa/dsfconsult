@@ -1,0 +1,13 @@
+{
+  "name": "dsf-consult-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSF Consult marketing website (static).",
+  "scripts": {
+    "start": "serve . -l tcp://0.0.0.0:${PORT:-3000} --no-port-switching"
+  },
+  "dependencies": {
+    "serve": "14.2.4"
+  },
+  "engines": { "node": ">=18" }
+}
