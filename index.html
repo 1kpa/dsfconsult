@@ -17,28 +17,48 @@ header{position:fixed;padding-block:17px;background:#080809dc;backdrop-filter:bl
 #final:before{content:"";z-index:-1;position:absolute;left:15%;bottom:16%;width:70%;height:130%;border-radius:50%;border-bottom:3px solid #ffd399;box-shadow:0 12px 32px -10px #ff641e;transform:scaleX(.3);opacity:0;transition:1.6s}
 #final.visible:before{transform:none;opacity:1}
 @media(prefers-reduced-motion:no-preference){video{transition:translate .45s ease-out}a.btn,button{transition:.25s}a.btn:hover,button:hover{transform:translateY(-3px)}}
-footer{flex-wrap:wrap;align-items:start;gap:30px;padding-block:52px;line-height:1.9;font-size:15px;border-top:1px solid #333}address{font-style:normal}footer small{margin-bottom:10px}footer a:hover{color:var(--o)}@media(max-width:760px){footer{flex-direction:column}}@media(max-width:900px){nav{display:none}}</style>
-<header><a href="#"><img src=reverse.svg alt="DSF Consult"></a><nav><a href="#process">How it works</a><a href="#results">Client results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav><a class=btn href="https://calendly.com/canadianaiworkforce-support/30min" target=_blank rel=noopener>Book a call ↗</a></header>
+footer{flex-wrap:wrap;align-items:start;gap:30px;padding-block:52px;line-height:1.9;font-size:15px;border-top:1px solid #333}address{font-style:normal}footer small{margin-bottom:10px}footer a:hover{color:var(--o)}@media(max-width:760px){footer{flex-direction:column}}@media(max-width:900px){nav{display:none}}summary{cursor:pointer;font-size:clamp(21px,3vw,34px);padding:22px 0;border-top:1px solid #555}output{display:block;white-space:pre-line;overflow-wrap:anywhere;font-size:22px;line-height:1.55}#calc button{border-color:#777}#calc{max-width:800px;display:grid;grid-template-columns:1fr 1fr;gap:12px}#calc>*{min-width:0}#calc output,#calc p{grid-column:1/-1}#calc label{color:#833411;letter-spacing:.5px}#calc input,#calc select{font-size:16px} @media(max-width:660px){#calc{display:block}}@media print{header,footer,main>*:not(#roi),button{display:none!important}#roi{padding:0}h2{font-size:28px}#calc input,#calc select{padding:4px;margin:4px 0}#calc{display:grid}output{font-size:17px}}
+#copper{position:fixed;top:0;left:0;width:360px;height:360px;z-index:6;touch-action:pan-y pinch-zoom;cursor:grab;will-change:transform;border:0;background:none;padding:0;border-radius:50%;transition:none;visibility:hidden}
+#copper:active{cursor:grabbing}#copper canvas{display:block;width:100%;height:100%;border-radius:50%;background:center/cover url(start.jpg);mask-image:radial-gradient(#000 62%,transparent 71%)}
+header>a:first-child{display:flex;align-items:center;gap:6px}#dock{width:42px;height:42px;flex:none}
+@media(max-width:1060px){nav{display:none}}
+@media(max-width:760px){header{padding:12px 4vw}header img{width:min(32vw,132px)}#dock{width:34px;height:34px}.screen{min-height:0;height:100svh}article{padding-top:0}aside{bottom:3%}}
+@media(max-height:700px) and (max-width:760px){h1{font-size:min(10vw,48px);margin:10px 0}article p{font-size:14px;line-height:1.3;margin-bottom:10px}article .btn{padding:10px 17px}}
+@media print{#copper{display:none}}
+</style>
+<button id="copper" aria-label="Spin copper sculpture. Drag horizontally or tap."><canvas width="720" height="720"></canvas></button><header><a href="#"><span id=dock></span><img src=reverse.svg alt="DSF Consult"></a><nav><a href="#process">How it works</a><a href="#results">Client results</a><a href="#pricing">Pricing</a><a href="#roi">ROI</a><a href="#contact">Contact</a></nav><a class=btn href="https://calendly.com/canadianaiworkforce-support/30min" target=_blank rel=noopener>Book a call ↗</a></header>
 <main><div id=film><div class=screen>
-<video muted playsinline preload=auto poster=start.jpg src=orbit.mp4 aria-hidden=true></video>
+
 <article><small id=tag>● &nbsp; AI outbound sales for B2B teams</small><h1 id=title1>Meet your<br>next <em>buyer.</em></h1><p id=desc>We find decision-makers, write personal outreach and follow up until there’s a conversation worth handing to your sales team.</p><a class="btn primary" href="#pricing">Explore pricing &nbsp; ↗</a></article>
-<aside>↓ SCROLL <progress max=1 value=0></progress><span id=count>01 / 03</span></aside></div></div>
+<aside>↔ DRAG OR SCROLL <progress max=1 value=0></progress><span id=count>01 / 03</span></aside></div></div>
 <section id=process class=light><small>01 / How it works</small><h2>Who should your team<br>talk to this week?</h2>
 <div class=row><div><small>01 / Research</small><h3>Find the right fit.</h3><p>We agree on industries, locations and job titles, then review potential buyers and check who can be contacted.</p></div><div><small>02 / Outreach</small><h3>Start a conversation.</h3><p>Our AI business development representative uses your approved messaging. We review replies and route pricing questions to your team.</p></div><div><small>03 / Handoff</small><h3>Prepare for the call.</h3><p>We coordinate meetings and record what the buyer needs in your CRM, so your team can pick up where the conversation left off.</p></div></div></section>
-<section id=scan><h2>See what’s <em>underneath.</em></h2><div class=model style="--y:50%"><img src=start.jpg alt=""><img id=wire src=start.jpg alt=""><div id=ray></div></div><label for=slider>Drag to scan the sales process</label><input type=range id=slider min=0 max=100 value=50><p id=insight style="margin:0 auto 42px;padding:0 16px">Outreach · We tailor the message to the buyer’s role.</p></section><section id=results><small>02 / One client’s experience</small><h2>From replies to <em>closed deals.</em></h2>
-<div class=row><div><strong>600+</strong><p>Responses received</p></div><div><strong>100</strong><p>Meetings booked</p></div></div><p>DSF Consult reports that one business also closed deals after we set up its campaign. Bookings reflect scheduled meetings. Attendance and deal value weren’t reported. Individual results vary.</p></section>
+<section id=scan><h2>See what’s <em>underneath.</em></h2><div class=model style="--y:50%"><img src=start.jpg alt=""><img id=wire src=start.jpg alt=""><div id=ray></div></div><label for=slider>Drag to scan the sales process</label><input type=range id=slider min=0 max=100 value=50><p id=insight style="margin:0 auto 42px;padding:0 16px">Outreach · We tailor the message to the buyer’s role.</p></section><section id=results><small>02 / Campaign case studies</small><h2>Which replies became <em>meetings?</em></h2>
+<div class=row><div><strong>104</strong><p>Hot leads in one week</p></div><div><strong>12</strong><p>Meetings booked that week</p></div></div>
+<p>In one week of partnership outreach, the campaign sent 7,481 emails and recorded 97.9% delivery. DSF’s summary reports 12 bookings. Attendance and revenue were not recorded in the summary.</p>
+<details open><summary>30 days of outreach · 175 hot leads</summary><p>The campaign dashboard shows 9,332 first emails and 4,361 follow-ups. Of the 13,693 emails, 98.3% reached a receiving server. The platform flagged 175 hot leads.</p><img style="width:min(100%,680px)" src="delivery.png" alt="Campaign dashboard showing 13,693 sends and 98.3% delivery"></details>
+<details><summary>Outreach · 223 hot leads</summary><p>In another reporting snapshot, a campaign recorded 16,645 emails and 98.3% delivery. The platform flagged 223 leads for follow-up. The reporting window and meeting count are unavailable.</p></details>
+<details><summary>Sales follow-up · 100 meetings booked</summary><p>One business reported more than 600 replies, 100 bookings and closed deals after setup. The business did not provide a date range, attendance figures or deal values.</p></details><p style="font-size:15px">A hot lead is a reply the platform identifies as promising. These historical snapshots may overlap and exceed our standard monthly allowance. Results vary.</p><h3>What could one deal be worth?</h3><strong>C$36,000</strong><p>For example, a cleaning contract at C$3,000 per month would generate C$36,000 in revenue if the customer paid for all 12 months. At a 30% gross margin, that leaves C$10,800 in gross profit before sales costs.</p><p>This example uses assumed terms. The campaigns above did not disclose contract values.</p><a class="btn primary" href="#roi">Use your own numbers ↗</a></section>
 <section id=pricing><small>03 / Pricing in Canadian dollars, before tax</small><h2>Who runs your outreach?</h2>
 <div class="row price"><div><small>DSF runs it</small><h3>Managed AI BDR</h3><div><strong>$1,997</strong> / month</div><p>Plus $1,500 setup. The first 90 days total $7,491.</p><ul><li>Targeting and campaign setup</li><li>Up to 5,000 emails monthly including follow-ups</li><li>Reply review, qualification and scheduling</li><li>CRM integration and weekly reporting</li></ul><button class=primary onclick="audit(0)">Discuss managed sales ↗</button></div>
 <div><small>Your team runs it</small><h3>Sales system build</h3><div><strong>$5,000</strong> once</div><p>One-time implementation. Your team covers ongoing software and usage fees.</p><ul><li>AI outreach and CRM configuration</li><li>Qualification and booking workflows</li><li>Sales dashboard and operating guide</li><li>Team training and 30 days of support</li></ul><button onclick="audit(1)">Discuss a system build ↗</button></div></div></section>
-<section class=light><small>04 / Break-even calculator</small><h2>How many wins cover the fee?</h2><div id=calc><label for=profit>Gross profit per new customer (CAD)</label><input id=profit type=number min=1 value=3000><output id=result></output></div><p>Based on the $7,491 managed service fee for 90 days. Use profit over the same period. This estimate excludes taxes and your internal sales costs.</p><button class=primary onclick="audit(0)">Request a free pipeline audit ↗</button></section><section id=final><small>DSF Consult</small><h2>Let’s find your next <em>buyer.</em></h2><a class="btn primary" target="_blank" rel=noopener href="https://calendly.com/canadianaiworkforce-support/30min">Book a 30-minute call ↗</a></section></main>
+<section class=light id=roi><small>04 / 90-day return calculator</small><h2>What would it take to break even?</h2>
+<p>Enter your own estimates in Canadian dollars. For one-time work, enter the deal amount and one paid month. The 90-day estimate assumes contracts start on day one. The starting figures illustrate one scenario.</p>
+<form id=calc onsubmit="return false"><label>Company<input id=companyName placeholder="Your business"></label><label>Service<select id=service><option value=7491>Managed service · $7,491</option><option value=5000>System build · $5,000</option></select></label><label>Monthly revenue per contract (CAD)<input type=number min=1 value=3000 required id=rev></label><label>Paid months per contract<input type=number min=1 max=120 value=12 required id=months></label><label>Gross margin (%)<input required type=number value=30 min=0 id=margin max=100 step=any></label><label>Meetings booked<input required type=number value=20 min=0 id=book step=1></label><label>Attendance (%)<input required type=number value=75 min=0 id=att max=100 step=any></label><label>Close rate for attended meetings (%)<input required type=number value=20 min=0 id=rate max=100 step=any></label><label>Additional software and labour costs<input required type=number value=0 min=0 id=extra step=any></label><output id=result aria-live=polite></output><p>ROI equals gross profit from expected wins less total cost, divided by total cost. Fractional wins represent a statistical average. Taxes excluded.</p><button type=reset>Reset</button> <button type=button onclick="print()">Print estimate</button></form></section>
+<script>
+(()=>{const form=document.querySelector('#calc'),out=form.querySelector('output'),n=id=>Number(form.querySelector('#'+id).value),cash=v=>v.toLocaleString('en-CA',{style:'currency',currency:'CAD'});
+function calc(){if(!form.checkValidity()){out.textContent='Check all inputs. Percentages must be between 0 and 100.';return}
+let cost=n('service')+n('extra'),full=n('rev')*n('months'),first=n('rev')*Math.min(3,n('months')),gp=first*n('margin')/100,w=n('book')*n('att')*n('rate')/10000,net=w*gp-cost;
+out.textContent=(form.querySelector('#companyName').value||'Your scenario')+'\nRevenue per deal over full term '+cash(full)+'\n90-day revenue per deal '+cash(first)+'\nEstimated 90-day revenue across wins '+cash(first*w)+'\n90-day cost '+cash(cost)+'\n90-day gross profit per win '+cash(gp)+'\nExpected wins '+w.toFixed(2)+'\nNet return '+cash(net)+'\nROI '+(net/cost*100).toFixed(1)+'%\n'+(gp?Math.ceil(cost/gp)+(Math.ceil(cost/gp)==1?' win to break even':' wins to break even'):'No break-even at zero margin')}
+form.oninput=calc;form.onreset=()=>setTimeout(calc);calc()})()
+</script><section id=final><small>DSF Consult</small><h2>Let’s find your next <em>buyer.</em></h2><a class="btn primary" target="_blank" rel=noopener href="https://calendly.com/canadianaiworkforce-support/30min">Book a 30-minute call ↗</a></section></main>
 <footer id="contact"><img src=reverse.svg alt="DSF Consult"><address><small>Scarborough office</small><a href="https://www.google.com/maps/search/?api=1&amp;query=55+Nugget+Avenue+Scarborough+ON+Canada" target="_blank" rel="noopener">Suite 230B, 55 Nugget Avenue<br>Scarborough, ON</a></address><div><small>Call us</small><a href="tel:+17093417322">709-341-7322</a><br><a href="tel:+17093418765">709-341-8765</a></div><div><small>Email us</small><a href="mailto:support@canadianaiworkforce.com">support@canadianaiworkforce.com</a></div><a href="#">Back to top ↑</a></footer>
 <dialog id=box><button id=close aria-label=Close onclick="box.close()">✕</button><h3>Free pipeline audit</h3><p>Tell us who you want to reach. We’ll review your target market and suggest a first campaign.</p><a class="btn primary" href="https://calendly.com/canadianaiworkforce-support/30min" target="_blank" rel="noopener">Book a 30-minute call ↗</a><p>Or prepare an email to support@canadianaiworkforce.com</p><form id=request><label>Company website<input required name=company placeholder="company.ca"></label><label>Ideal customer<input required name=buyer placeholder="Commercial property managers"></label><label>Service<select id=plan><option>Managed AI BDR</option><option>Sales system build</option></select></label><button class=primary id=action>Open email draft ↗</button><p id=note role=status></p></form></dialog>
 <script>
-const video=document.querySelector('video'),slides=[[title1.innerHTML,desc.textContent,tag.textContent],['Find the<br>right <em>people.</em>','For a commercial cleaner, that might be a property manager opening a new office or a builder preparing for handover.','●   Buyer research'],['Make every<br>reply <em>count.</em>','A request for a quote, a referral and a meeting each need a different next step. We track them separately.','●   Human-led follow-up']];
-let current=0,desired=0;function seek(){if(video.readyState>=1&&!video.seeking&&Math.abs(video.currentTime-desired)>.03)video.currentTime=desired}
-function update(){let f=Math.min(1,Math.max(0,-film.getBoundingClientRect().top/Math.max(1,film.offsetHeight-film.firstElementChild.offsetHeight)));if(matchMedia('(prefers-reduced-motion: reduce)').matches)f=0;desired=f*(video.duration||6)*.99;seek();document.querySelector('progress').value=f;let i=Math.min(2,Math.floor(f*3));if(i!=current){current=i;document.querySelector("article").animate([{opacity:.3,transform:"translateY(14px)"},{opacity:1,transform:"none"}],{duration:380});[title1.innerHTML,desc.textContent,tag.textContent]=slides[i];count.textContent='0'+(i+1)+' / 03'}}
-video.onseeked=seek;video.onloadedmetadata=update;addEventListener('scroll',update);update();
-profit.oninput=()=>result.textContent=profit.value>0?Math.ceil(7491/profit.value)+' managed-service wins':'Enter a positive amount';profit.oninput();
+const slides=[[title1.innerHTML,desc.textContent,tag.textContent],['Find the<br>right <em>people.</em>','For a commercial cleaner, that might be a property manager opening a new office or a builder preparing for handover.','●   Buyer research'],['Make every<br>reply <em>count.</em>','A request for a quote, a referral and a meeting each need a different next step. We track them separately.','●   Human-led follow-up']];
+let current=0,phase=0;
+function update(){let f=Math.min(1,Math.max(0,-film.getBoundingClientRect().top/Math.max(1,film.offsetHeight-film.firstElementChild.offsetHeight)));if(matchMedia('(prefers-reduced-motion: reduce)').matches)f=0;phase=f;document.querySelector('progress').value=f;let i=Math.min(2,Math.floor(f*3));if(i!=current){current=i;document.querySelector("article").animate([{opacity:.3,transform:"translateY(14px)"},{opacity:1,transform:"none"}],{duration:380});[title1.innerHTML,desc.textContent,tag.textContent]=slides[i];count.textContent='0'+(i+1)+' / 03'}}
+addEventListener('scroll',update);update();
 function audit(i){plan.selectedIndex=i;note.textContent='';box.showModal()}
 const recipient='support@canadianaiworkforce.com';
 request.onsubmit=async e=>{e.preventDefault();let msg='Free pipeline audit — '+plan.value+' · Website '+request.elements.company.value+' · Target customers '+request.buyer.value;if(recipient){location.href='mailto:'+recipient+'?subject=Pipeline%20audit&body='+encodeURIComponent(msg);note.textContent='Send the draft in your email app to complete your request.'}else{try{await navigator.clipboard.writeText(msg);note.textContent='Copied. Paste this into your conversation with DSF Consult. Nothing has been sent.'}catch{note.textContent=msg+' — Copy and send to DSF Consult.'}}}
@@ -51,8 +71,47 @@ model.onpointerdown=move;model.onpointermove=e=>{if(e.buttons)move(e)};
 if(motion){
 let obs=new IntersectionObserver(entries=>entries.forEach(({target:t,isIntersecting:v})=>{if(!v)return;t.classList.add('visible');t.animate([{opacity:0,transform:'translateY(35px)'},{opacity:1,transform:'none'}],{duration:750,easing:'ease-out'});obs.unobserve(t)}));
 document.querySelectorAll('section h2,.row>div,#final').forEach(t=>obs.observe(t));
-film.onpointermove=e=>{if(e.pointerType==='mouse')video.style.translate=(e.clientX/innerWidth-.5)*32+'px '+(e.clientY/innerHeight-.5)*30+'px'};
+
 addEventListener('scroll',()=>{let r=model.getBoundingClientRect();if(!manual&&r.top<innerHeight&&r.bottom>0)showScan((innerHeight-r.top)/(innerHeight+r.height)*160-30)});
 let stats=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;let el=e.target,last=el.textContent,start=performance.now();function tick(t){let f=Math.min(1,(t-start)/1200);el.textContent=f===1?last:Math.round(parseInt(last)*(1-(1-f)**3));if(f<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);stats.unobserve(el)}));document.querySelectorAll('#results strong').forEach(el=>stats.observe(el));
 }else document.querySelector('#final').classList.add('visible')
+</script>
+
+<script>
+(()=>{
+const orb=document.querySelector('#copper'),ctx=orb.querySelector('canvas').getContext('2d'),dock=document.querySelector('#dock'),screenEl=film.firstElementChild;
+const frames=[],clamp=x=>Math.max(0,Math.min(1,x));
+let next=0,last=-1,turn=0,offset=0,tilt=0,aim=0,drift=0,down=null,moved=false,prev=0;
+function loadFrame(){
+ if(next>=96)return;
+ const n=(next%2?48:0)+Math.floor(next/2),im=new Image();next++;
+ im.onload=()=>{frames[n]=im;loadFrame()};im.onerror=loadFrame;im.src='motion/'+n+'.webp'
+}
+if(motion)for(let i=0;i<3;i++)loadFrame();
+orb.onpointerdown=e=>{down=[e.clientX,offset];moved=false;orb.setPointerCapture(e.pointerId)};
+orb.onpointermove=e=>{if(down){let dx=e.clientX-down[0];if(Math.abs(dx)>4)moved=true;offset=down[1]+dx*.68}};
+orb.onpointerup=orb.onpointercancel=()=>down=null;
+orb.onclick=e=>{if(!moved||!e.detail)offset+=120;moved=false};
+window.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')aim=(e.clientX/innerWidth-.5)*34});
+function tick(t){
+ const dt=Math.min(48,t-prev);prev=t;
+ const h=screenEl.offsetHeight,w=innerWidth,m=w<=760,slot=dock.getBoundingClientRect(),end=film.offsetHeight-h;
+ let q=motion?clamp((scrollY-end+h*.18)/(h*.54)):Number(scrollY>h*.35);q=q*q*(3-2*q);
+ const top=m?document.querySelector('article').getBoundingClientRect().bottom-screenEl.getBoundingClientRect().top+6:0;
+ let size=m?Math.max(80,Math.min(.95*w,h-top-44)):Math.min(w*.553,h*.85);
+ let x=m?w/2:w*.718,y=m?top+(h-top-42)*.5:h*.515;
+ x+=(slot.left+slot.width/2-x)*q;y+=(slot.top+slot.height/2-y)*q;
+ size+=(slot.width-size)*q;
+ if(motion&&!down)drift+=dt*.0035;
+ const ease=motion?1-Math.exp(-dt/95):1;
+ tilt+=(aim-tilt)*ease;turn+=((motion?phase*138+scrollY*.022+tilt:0)+offset-turn)*ease;
+ const angle=turn+drift;
+ orb.style.transform='translate3d('+(x-180)+'px,'+(y-180)+'px,0) scale('+size/360+') rotate('+angle+'deg)';
+ orb.style.visibility='visible';
+ let index=Math.round(95*clamp(phase*.92+Math.abs(Math.sin((drift+offset)*.015))*.08));
+ if(frames[index]&&last!==index){ctx.drawImage(frames[index],0,0,720,720);last=index}
+ requestAnimationFrame(tick)
+}
+requestAnimationFrame(tick)
+})()
 </script></html>
